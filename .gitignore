@@ -1,0 +1,50 @@
+# IDE and editors
+.idea/
+.vscode/
+
+# dependencies
+node_modules/
+frontend/node_modules/
+
+# builds
+build/
+frontend/build/
+dist/
+
+# environment files
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# keep examples
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# database
+*.db
+backend/chat.db
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+backend/.venv/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# system files
+.DS_Store
+
+# archive files
+*.zip
+*.tar.gz
+*.tar
+*.tgz
